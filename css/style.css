@@ -1,5 +1,29 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("../fonts/Roboto-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("../fonts/Roboto-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("../fonts/Roboto-Italic.woff2") format("woff2");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
 * {
-  box-sizing: content-box;
+  box-sizing: border-box;
   padding: 0;
   margin: 0;
   font-family: Roboto, Verdana, sans-serif;
@@ -33,7 +57,7 @@ ul {
 }
 
 .header__container {
-  margin: 0 228px;
+  margin: 0 350px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -64,7 +88,7 @@ ul {
 }
 
 .hero__container {
-  margin: 0 228px;
+  margin: 0 350px;
   height: 370px;
   display: flex;
   justify-content: space-between;
@@ -95,7 +119,7 @@ ul {
   color: #e5e7eb;
 }
 
-.hero__btn {
+.btn_blue {
   background-color: #3882f6;
   border: none;
 }
@@ -107,7 +131,7 @@ ul {
 }
 
 .info__container {
-  margin: 0 228px;
+  margin: 0 350px;
   height: 450px;
 }
 
@@ -131,7 +155,7 @@ ul {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 6px;
+  gap: 10px;
 }
 
 .card__img {
@@ -156,7 +180,7 @@ ul {
 }
 
 .quote__container {
-  margin: 0 228px;
+  margin: 0 350px;
   height: 400px;
   display: flex;
   flex-direction: column;
@@ -178,4 +202,67 @@ ul {
   font-weight: 700;
   align-self: flex-end;
   padding-right: 100px;
+}
+
+.sign {
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign__container {
+  margin: 0 350px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign__module {
+  width: 1400px;
+  height: 250px;
+  background-color: #3882f6;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 15px;
+}
+
+.sign__title {
+  color: #f9faf8;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.sign__subtitle {
+  color: #f9faf8;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.btn_transparent {
+  background-color: transparent;
+  border: 2px solid #f9faf8;
+}
+
+.footer {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1f2937;
+}
+
+.footer__container {
+  margin: 0 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__copyright {
+  font-size: 18px;
+  color: #f9faf8;
 }
